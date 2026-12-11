@@ -1,0 +1,101 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Region,Customer_Type
+ORD-1001,1/3/2026,Laptop,Electronics,1,52999,East,Online
+ORD-1002,1/10/2026,Office Chair,Furniture,1,6499,South,Retail
+ORD-1003,1/10/2026,Table Fan,Home Appliances,2,1899,West,Online
+ORD-1004,1/11/2026,Gel Pen Pack,Stationery,16,120,West,Corporate
+ORD-1005,1/12/2026,LED Monitor,Electronics,5,11499,North,Corporate
+ORD-1006,1/17/2026,Gel Pen Pack,Stationery,43,120,West,Corporate
+ORD-1007,1/17/2026,Notebook Set,Stationery,15,249,West,Corporate
+ORD-1008,1/23/2026,Electric Kettle,Home Appliances,2,1299,North,Online
+ORD-1009,1/29/2026,Wireless Earbuds,Electronics,4,2499,North,Corporate
+ORD-1010,1/31/2026,Bookshelf,Furniture,1,4799,North,Retail
+ORD-1011,2/2/2026,Bookshelf,Furniture,4,4799,South,Corporate
+ORD-1012,2/2/2026,Notebook Set,Stationery,5,249,East,Online
+ORD-1013,2/4/2026,Notebook Set,Stationery,4,249,West,Online
+ORD-1014,2/6/2026,Notebook Set,Stationery,5,249,South,Retail
+ORD-1015,2/9/2026,Wireless Earbuds,Electronics,1,2499,South,Retail
+ORD-1016,2/27/2026,Wireless Earbuds,Electronics,1,2499,East,Retail
+ORD-1017,3/2/2026,Laptop,Electronics,1,52999,West,Retail
+ORD-1018,3/5/2026,Smartphone,Electronics,2,18999,North,Retail
+ORD-1019,3/16/2026,Smartphone,Electronics,2,18999,North,Online
+ORD-1020,3/20/2026,Bookshelf,Furniture,1,4799,North,Retail
+ORD-1021,3/21/2026,Study Desk,Furniture,1,8999,West,Retail
+ORD-1022,3/23/2026,Laptop,Electronics,7,52999,North,Corporate
+ORD-1023,3/24/2026,Office Chair,Furniture,1,6499,North,Retail
+ORD-1024,3/24/2026,Wireless Earbuds,Electronics,2,2499,North,Retail
+ORD-1025,3/25/2026,Bookshelf,Furniture,1,4799,South,Online
+ORD-1026,3/27/2026,Electric Kettle,Home Appliances,2,1299,East,Corporate
+ORD-1027,3/28/2026,A4 Paper Ream,Stationery,1,320,West,Retail
+ORD-1028,3/29/2026,Mixer Grinder,Home Appliances,1,3799,South,Retail
+ORD-1029,4/4/2026,Electric Kettle,Home Appliances,1,1299,South,Online
+ORD-1030,4/10/2026,Table Fan,Home Appliances,2,1899,South,Retail
+ORD-1031,4/11/2026,Gel Pen Pack,Stationery,5,120,East,Online
+ORD-1032,4/11/2026,Bookshelf,Furniture,1,4799,West,Retail
+ORD-1033,4/12/2026,A4 Paper Ream,Stationery,30,320,North,Corporate
+ORD-1034,4/14/2026,A4 Paper Ream,Stationery,43,320,North,Corporate
+ORD-1035,4/16/2026,Table Fan,Home Appliances,1,1899,North,Retail
+ORD-1036,4/20/2026,Smartphone,Electronics,2,18999,North,Online
+ORD-1037,4/30/2026,Electric Kettle,Home Appliances,1,1299,East,Retail
+ORD-1038,4/30/2026,Study Desk,Furniture,10,8999,South,Corporate
+ORD-1039,5/9/2026,Wireless Earbuds,Electronics,8,2499,North,Corporate
+ORD-1040,5/10/2026,Office Chair,Furniture,7,6499,South,Corporate
+ORD-1041,5/19/2026,Electric Kettle,Home Appliances,1,1299,South,Online
+ORD-1042,5/22/2026,Table Fan,Home Appliances,1,1899,South,Online
+ORD-1043,5/25/2026,A4 Paper Ream,Stationery,3,320,West,Retail
+ORD-1044,5/25/2026,Electric Kettle,Home Appliances,1,1299,South,Retail
+ORD-1045,5/26/2026,A4 Paper Ream,Stationery,5,320,North,Retail
+ORD-1046,5/31/2026,Mixer Grinder,Home Appliances,1,3799,West,Retail
+ORD-1047,6/2/2026,Smartphone,Electronics,1,18999,East,Retail
+ORD-1048,6/11/2026,Smartphone,Electronics,1,18999,East,Retail
+ORD-1049,6/11/2026,Wireless Earbuds,Electronics,7,2499,South,Corporate
+ORD-1050,6/25/2026,Wireless Earbuds,Electronics,1,2499,North,Online
+ORD-1051,7/13/2026,Study Desk,Furniture,1,8999,South,Retail
+ORD-1052,7/15/2026,Smartphone,Electronics,1,18999,East,Online
+ORD-1053,7/23/2026,A4 Paper Ream,Stationery,1,320,North,Retail
+ORD-1054,7/25/2026,Table Fan,Home Appliances,4,1899,South,Corporate
+ORD-1055,7/29/2026,Mixer Grinder,Home Appliances,3,3799,South,Corporate
+ORD-1056,8/1/2026,Laptop,Electronics,1,52999,West,Retail
+ORD-1057,8/2/2026,Wireless Earbuds,Electronics,1,2499,South,Retail
+ORD-1058,8/3/2026,A4 Paper Ream,Stationery,5,320,East,Online
+ORD-1059,8/9/2026,Electric Kettle,Home Appliances,1,1299,West,Retail
+ORD-1060,8/11/2026,Mixer Grinder,Home Appliances,1,3799,North,Online
+ORD-1061,8/13/2026,Electric Kettle,Home Appliances,2,1299,West,Online
+ORD-1062,8/17/2026,Electric Kettle,Home Appliances,2,1299,North,Online
+ORD-1063,8/19/2026,Gel Pen Pack,Stationery,1,120,West,Retail
+ORD-1064,8/22/2026,Wireless Earbuds,Electronics,2,2499,South,Online
+ORD-1065,8/25/2026,Mixer Grinder,Home Appliances,1,3799,North,Online
+ORD-1066,8/28/2026,Wireless Earbuds,Electronics,1,2499,West,Retail
+ORD-1067,8/29/2026,LED Monitor,Electronics,8,11499,East,Corporate
+ORD-1068,8/29/2026,Mixer Grinder,Home Appliances,1,3799,North,Retail
+ORD-1069,8/31/2026,Table Fan,Home Appliances,2,1899,North,Retail
+ORD-1070,9/1/2026,Notebook Set,Stationery,3,249,South,Retail
+ORD-1071,9/4/2026,Table Fan,Home Appliances,1,1899,South,Retail
+ORD-1072,9/12/2026,Gel Pen Pack,Stationery,5,120,East,Retail
+ORD-1073,9/15/2026,Table Fan,Home Appliances,1,1899,South,Online
+ORD-1074,9/20/2026,Smartphone,Electronics,7,18999,East,Corporate
+ORD-1075,9/23/2026,Notebook Set,Stationery,3,249,South,Retail
+ORD-1076,10/1/2026,Notebook Set,Stationery,6,249,South,Retail
+ORD-1077,10/2/2026,Smartphone,Electronics,2,18999,East,Retail
+ORD-1078,10/3/2026,Electric Kettle,Home Appliances,4,1299,South,Corporate
+ORD-1079,10/11/2026,Mixer Grinder,Home Appliances,1,3799,South,Retail
+ORD-1080,10/14/2026,A4 Paper Ream,Stationery,39,320,South,Corporate
+ORD-1081,10/17/2026,Notebook Set,Stationery,18,249,East,Corporate
+ORD-1082,10/17/2026,LED Monitor,Electronics,7,11499,North,Corporate
+ORD-1083,10/18/2026,Table Fan,Home Appliances,2,1899,North,Retail
+ORD-1084,10/22/2026,Wireless Earbuds,Electronics,1,2499,West,Retail
+ORD-1085,10/25/2026,Notebook Set,Stationery,4,249,South,Online
+ORD-1086,10/25/2026,Notebook Set,Stationery,6,249,South,Retail
+ORD-1087,10/28/2026,Office Chair,Furniture,1,6499,West,Retail
+ORD-1088,10/29/2026,Electric Kettle,Home Appliances,2,1299,North,Online
+ORD-1089,11/1/2026,Mixer Grinder,Home Appliances,5,3799,North,Corporate
+ORD-1090,11/4/2026,Wireless Earbuds,Electronics,2,2499,North,Online
+ORD-1091,11/6/2026,Bookshelf,Furniture,6,4799,South,Corporate
+ORD-1092,11/10/2026,Table Fan,Home Appliances,2,1899,West,Online
+ORD-1093,11/15/2026,A4 Paper Ream,Stationery,4,320,South,Online
+ORD-1094,11/17/2026,Gel Pen Pack,Stationery,3,120,East,Online
+ORD-1095,11/20/2026,A4 Paper Ream,Stationery,27,320,South,Corporate
+ORD-1096,11/23/2026,Gel Pen Pack,Stationery,3,120,South,Retail
+ORD-1097,11/24/2026,A4 Paper Ream,Stationery,2,320,South,Retail
+ORD-1098,11/28/2026,Smartphone,Electronics,2,18999,South,Retail
+ORD-1099,11/29/2026,A4 Paper Ream,Stationery,2,320,West,Retail
+ORD-1100,11/30/2026,Office Chair,Furniture,1,6499,West,Online
